@@ -1,8 +1,8 @@
 # Olá, eu sou o Luís 👋
 
-Advogado em Porto Alegre/RS, cursando **Engenharia de Software** e
-**Análise e Desenvolvimento de Sistemas** (EAD), em transição para
-a área de tecnologia — com foco em concursos públicos de TI e em
+Atualmente servidor público, já fui advogado em Porto Alegre/RS.
+Curso **Engenharia de Software** e **Análise e Desenvolvimento de
+Sistemas** (EAD), em transição para a área de tecnologia — com foco em concursos públicos de TI e em
 arquitetura de sistemas/backend.
 
 Uso Linux (Debian) no dia a dia e gosto de ferramentas locais,
